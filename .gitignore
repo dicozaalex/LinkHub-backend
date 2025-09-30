@@ -1,0 +1,13 @@
+# Compiled binary
+# The name will match your backend folder name by default
+api
+
+# Environment variables file
+.env
+
+# Log files
+*.log
+
+# OS-generated files
+.DS_Store
+Thumbs.db
